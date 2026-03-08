@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Reports</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sidebar">
+<a href="dashboard.html">Dashboard</a>
+<a href="reports.html">Reports</a>
+<a href="settings.html">Settings</a>
+</div>
+<div class="content">
+<h2>Survey Reports</h2>
+<div class="filters">
+<input type="date" id="date">
+<select id="area">
+<option>All Areas</option>
+<option>North</option>
+<option>South</option>
+</select>
+<select id="type">
+<option>All Types</option>
+<option>Water</option>
+<option>Electric</option>
+</select>
+<input type="text" placeholder="Conducted By">
+<button onclick="filterReports()">Filter</button>
+</div>
+<table border="1" cellpadding="10">
+<tr>
+<th>Date</th>
+<th>Area</th>
+<th>Type</th>
+<th>Conducted By</th>
+</tr>
+<tr>
+<td>2026-03-01</td>
+<td>North</td>
+<td>Water</td>
+<td>John</td>
+</tr>
+</table>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
